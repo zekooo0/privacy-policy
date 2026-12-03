@@ -1,217 +1,629 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - ZakariaLabs</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — zakarialabs</title>
+  <meta name="description" content="Privacy Policy for mobile applications published by zakarialabs on Google Play." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #fbf9f4;
+      --ink: #1c1917;
+      --ink-secondary: #4a453f;
+      --muted: #78716a;
+      --accent: #b84a27;
+      --accent-hover: #9a3b1d;
+      --border: #dfd8cc;
+      --pill-bg: #ebe5d9;
+      --knob: #fbf9f4;
+    }
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f5f5f5;
-            padding: 20px;
-        }
+    html.dark {
+      --bg: #141210;
+      --surface: #1b1815;
+      --ink: #efeae0;
+      --ink-secondary: #bfb7aa;
+      --muted: #8a8277;
+      --accent: #d96b43;
+      --accent-hover: #e67f58;
+      --border: #2c2722;
+      --pill-bg: #2c2722;
+      --knob: #efeae0;
+    }
 
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background-color: white;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
+    * {
+      box-sizing: border-box;
+    }
 
-        h1 {
-            color: #2c3e50;
-            margin-bottom: 10px;
-            font-size: 2em;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        h2 {
-            color: #34495e;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 5px;
-        }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
 
-        p {
-            margin-bottom: 15px;
-            text-align: justify;
-        }
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+    }
 
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 2px solid #eee;
-        }
+    /* Top utility bar matching zakarialabs.space */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
 
-        .last-updated {
-            color: #7f8c8d;
-            font-size: 0.9em;
-            font-style: italic;
-        }
+    .topbar a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
 
-        .contact {
-            background-color: #ecf0f1;
-            padding: 20px;
-            border-radius: 5px;
-            margin-top: 30px;
-        }
+    .topbar a:hover {
+      color: var(--accent);
+    }
 
-        .contact a {
-            color: #3498db;
-            text-decoration: none;
-        }
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 0;
+      padding: 4px 0;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: none;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
 
-        .contact a:hover {
-            text-decoration: underline;
-        }
+    .theme-btn:hover {
+      color: var(--ink);
+    }
 
-        ul {
-            margin-left: 30px;
-            margin-bottom: 15px;
-        }
+    .switch-track {
+      position: relative;
+      display: inline-block;
+      width: 30px;
+      height: 16px;
+      border-radius: 999px;
+      background-color: var(--pill-bg);
+      border: 1px solid var(--border);
+      transition: background-color 0.2s ease;
+    }
 
-        li {
-            margin-bottom: 8px;
-        }
+    .switch-knob {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--muted);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
 
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
-            }
+    html.dark .switch-knob {
+      transform: translateX(14px);
+      background-color: var(--accent);
+    }
 
-            h1 {
-                font-size: 1.5em;
-            }
+    /* Title Header */
+    .header {
+      padding: 44px 0 32px;
+    }
 
-            h2 {
-                font-size: 1.2em;
-            }
+    .eyebrow {
+      margin: 0 0 12px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
 
-            body {
-                padding: 10px;
-            }
-        }
-    </style>
+    h1 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-weight: 400;
+      font-size: clamp(2.1rem, 5vw, 2.85rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .lead {
+      margin: 20px 0 0;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    /* Hairline 3-column metadata strip */
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-top: 28px;
+    }
+
+    .meta-cell {
+      padding: 14px 16px 14px 0;
+    }
+
+    .meta-cell + .meta-cell {
+      padding-left: 16px;
+      border-left: 1px solid var(--border);
+    }
+
+    .meta-label {
+      display: block;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .meta-value a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .meta-value a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Sections */
+    main {
+      margin-top: 8px;
+    }
+
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-num {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-weight: 400;
+      font-size: 1.45rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 12px;
+      padding-left: 18px;
+      color: var(--ink-secondary);
+    }
+
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    a.inline-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    a.inline-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Contact row */
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fbf9f4;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 20px 18px 48px;
+      }
+
+      .header {
+        padding: 32px 0 24px;
+      }
+
+      .meta-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .meta-cell {
+        padding: 12px 0;
+      }
+
+      .meta-cell + .meta-cell {
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid var(--border);
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1>Privacy Policy</h1>
-            <p><strong>ZakariaLabs</strong></p>
-            <p class="last-updated">Last Updated: January 15, 2026</p>
+  <div class="page">
+    <header class="topbar">
+      <a href="https://www.zakarialabs.space/" target="_blank" rel="noopener noreferrer">zakarialabs &middot; legal</a>
+      <button id="themeToggle" class="theme-btn no-print" type="button" aria-label="Toggle night edition" aria-pressed="false">
+        <span>Night edition</span>
+        <span class="switch-track" aria-hidden="true">
+          <span class="switch-knob"></span>
+        </span>
+      </button>
+    </header>
+
+    <div class="header">
+      <p class="eyebrow">Google Play Store &middot; Developer Policy</p>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Mobile Applications by zakarialabs</p>
+      <p class="lead">
+        This Privacy Policy explains how <strong>zakarialabs</strong> handles information across our Android applications distributed on the Google Play Store.
+      </p>
+
+      <div class="meta-strip">
+        <div class="meta-cell">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">zakarialabs</span>
         </div>
-
-        <section>
-            <h2>Introduction</h2>
-            <p>
-                Welcome to ZakariaLabs. We respect your privacy and are committed to protecting your personal information.
-                This Privacy Policy explains how we handle information in relation to our mobile applications available on
-                the Google Play Store.
-            </p>
-        </section>
-
-        <section>
-            <h2>Information Collection and Use</h2>
-            <p>
-                <strong>We do not collect, store, or process any personally identifiable information from our users.</strong>
-                Our applications are designed to function without requiring any personal data such as:
-            </p>
-            <ul>
-                <li>Name</li>
-                <li>Email address</li>
-                <li>Phone number</li>
-                <li>Physical address</li>
-                <li>Location data</li>
-                <li>Device identifiers</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Analytics and Usage Data</h2>
-            <p>
-                Our applications may collect basic, anonymous analytics data to help us understand how users interact with
-                our apps and to improve their functionality. This data is aggregated and cannot be used to identify individual users.
-                The information collected may include:
-            </p>
-            <ul>
-                <li>App usage statistics (features accessed, time spent)</li>
-                <li>Crash reports and error logs</li>
-                <li>Device type and operating system version</li>
-                <li>General performance metrics</li>
-            </ul>
-            <p>
-                This information is used solely for the purpose of improving app performance, fixing bugs, and enhancing user experience.
-            </p>
-        </section>
-
-        <section>
-            <h2>Third-Party Services</h2>
-            <p>
-                Our applications <strong>do not integrate with any third-party services</strong> that collect user data.
-                We do not use advertising networks, analytics platforms, or other external SDKs that may track user information.
-            </p>
-        </section>
-
-        <section>
-            <h2>Data Security</h2>
-            <p>
-                Since we do not collect personal information, there is no personal data at risk. However, we are committed
-                to ensuring that our applications are secure and free from vulnerabilities that could compromise user experience.
-            </p>
-        </section>
-
-        <section>
-            <h2>Children's Privacy</h2>
-            <p>
-                Our applications do not knowingly collect any information from children under the age of 13. Since we do not
-                collect personal data at all, our apps are safe for users of all ages. If you believe we have inadvertently
-                collected information from a child, please contact us immediately.
-            </p>
-        </section>
-
-        <section>
-            <h2>Changes to This Privacy Policy</h2>
-            <p>
-                We may update this Privacy Policy from time to time to reflect changes in our practices or for legal reasons.
-                We will notify users of any significant changes by updating the "Last Updated" date at the top of this policy.
-                We encourage you to review this page periodically for the latest information on our privacy practices.
-            </p>
-        </section>
-
-        <section>
-            <h2>Your Rights</h2>
-            <p>
-                Since we do not collect personal information, there is no personal data to access, modify, or delete.
-                However, if you have any concerns about how our applications work or how data is handled, please feel free
-                to contact us.
-            </p>
-        </section>
-
-        <div class="contact">
-            <h2>Contact Us</h2>
-            <p>
-                If you have any questions, concerns, or suggestions regarding this Privacy Policy or our applications,
-                please contact us at:
-            </p>
-            <p>
-                <strong>Email:</strong> <a href="mailto:ahmedzakria102@gmail.com">ahmedzakria102@gmail.com</a>
-            </p>
-            <p>
-                <strong>Developer:</strong> ZakariaLabs
-            </p>
+        <div class="meta-cell">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a></span>
         </div>
+        <div class="meta-cell">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 3, 2026</span>
+        </div>
+      </div>
     </div>
+
+    <main>
+      <section id="scope">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2>Scope</h2>
+        </div>
+        <p>
+          This policy applies to all mobile applications published by <strong>zakarialabs</strong> ("we," "our," or "us") on Google Play. Each app's store listing also includes a <strong>Data safety</strong> section detailing any specific data practices for that application.
+        </p>
+      </section>
+
+      <section id="information-we-collect">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2>Information We Collect</h2>
+        </div>
+        <p>Depending on the features of the specific app you use, we may process:</p>
+        <ul>
+          <li><strong>Information you provide:</strong> Your email address and message if you contact us for support, or optional account details if an app supports user accounts or cloud sync.</li>
+          <li><strong>Diagnostics and technical data:</strong> Basic non-personal data such as device model, OS version, app version, and crash logs used to keep our apps stable.</li>
+          <li><strong>Local device data:</strong> Settings, preferences, and user-created content in offline or local-first apps remain stored on your device. Device permissions are requested only when needed for a feature you use.</li>
+        </ul>
+      </section>
+
+      <section id="how-we-use-information">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2>How We Use Information</h2>
+        </div>
+        <ul>
+          <li>Provide and maintain core app functionality.</li>
+          <li>Diagnose crashes, fix bugs, and improve performance.</li>
+          <li>Respond to support emails and data deletion requests.</li>
+          <li>Prevent abuse, fraud, and security issues, and comply with legal obligations.</li>
+        </ul>
+      </section>
+
+      <section id="third-party-services">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2>Third-Party Services &amp; Data Sharing</h2>
+        </div>
+        <p>
+          We do <strong>not</strong> sell or rent your personal data to third parties.
+        </p>
+        <p>
+          Some apps may use standard platform or infrastructure providers (such as Google Play Services, crash reporting, analytics, or advertising SDKs when disclosed in that app's Data safety section). Any third-party providers handle data under their own privacy policies and Google Play's User Data policy. We may also disclose information when required by law.
+        </p>
+      </section>
+
+      <section id="data-security">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2>Data Security</h2>
+        </div>
+        <p>
+          Any data transmitted between our apps and external servers is encrypted in transit using HTTPS/TLS. We apply reasonable technical safeguards to protect information we handle, though no method of electronic storage or transmission is completely secure.
+        </p>
+      </section>
+
+      <section id="retention-and-deletion">
+        <div class="section-head">
+          <span class="section-num">06</span>
+          <h2>Data Retention &amp; Deletion</h2>
+        </div>
+        <p>
+          We keep personal information only as long as needed to provide the app, answer your inquiry, or meet legal requirements.
+        </p>
+        <ul>
+          <li><strong>Local data:</strong> Clear the app's storage in Android settings or uninstall the app to remove local data immediately.</li>
+          <li><strong>Account or data deletion:</strong> Where an app supports accounts, you can delete your account in-app. You can also email <a class="inline-link" href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a> with the subject <em>"Data Deletion Request"</em> and the app name. Verified requests are completed within 30 days, unless retention is required by law or for security and fraud prevention.</li>
+        </ul>
+      </section>
+
+      <section id="childrens-privacy">
+        <div class="section-head">
+          <span class="section-num">07</span>
+          <h2>Children's Privacy</h2>
+        </div>
+        <p>
+          Our apps are not directed to children under 13 (or the minimum age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact <a class="inline-link" href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a> so we can delete it promptly.
+        </p>
+      </section>
+
+      <section id="rights-and-updates">
+        <div class="section-head">
+          <span class="section-num">08</span>
+          <h2>Your Rights &amp; Policy Updates</h2>
+        </div>
+        <p>
+          Depending on your region, you may request access to, correction of, or deletion of your personal data, and you can revoke optional permissions anytime in your Android settings.
+        </p>
+        <p>
+          We may update this Privacy Policy periodically. Any changes will be posted on this page with an updated Effective Date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <div class="section-head">
+          <span class="section-num">09</span>
+          <h2>Contact</h2>
+        </div>
+        <p>
+          Questions or privacy requests for <strong>zakarialabs</strong> can be sent directly to <a class="inline-link" href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a>.
+        </p>
+        <div class="contact-actions no-print">
+          <a class="btn btn-primary" href="mailto:code.ahmedzakaria@gmail.com?subject=Privacy%20Inquiry%20-%20zakarialabs">Email Developer &#8599;</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" type="button">Copy Email</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://www.zakarialabs.space/" target="_blank" rel="noopener noreferrer">&larr; Back to zakarialabs.space</a>
+      <span>&copy; 2026 zakarialabs</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const EMAIL = 'code.ahmedzakaria@gmail.com';
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+
+      function applyTheme(isDark) {
+        htmlEl.classList.toggle('dark', isDark);
+        if (themeToggle) {
+          themeToggle.setAttribute('aria-pressed', String(isDark));
+        }
+      }
+
+      let saved = null;
+      try {
+        saved = localStorage.getItem('zakarialabs_night');
+      } catch (e) {
+        saved = null;
+      }
+      applyTheme(saved === 'true');
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          const next = !htmlEl.classList.contains('dark');
+          applyTheme(next);
+          try {
+            localStorage.setItem('zakarialabs_night', String(next));
+          } catch (e) {}
+        });
+      }
+
+      if (copyEmailBtn) {
+        let resetTimer = null;
+        function setCopied() {
+          copyEmailBtn.textContent = 'Copied';
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            copyEmailBtn.textContent = 'Copy Email';
+          }, 2000);
+        }
+
+        copyEmailBtn.addEventListener('click', function () {
+          function fallback() {
+            const ta = document.createElement('textarea');
+            ta.value = EMAIL;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+              setCopied();
+            } catch (e) {}
+            document.body.removeChild(ta);
+          }
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(EMAIL).then(setCopied, fallback);
+          } else {
+            fallback();
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
