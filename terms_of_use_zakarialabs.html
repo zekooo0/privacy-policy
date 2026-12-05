@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — zakarialabs</title>
+  <meta name="description" content="Terms of Use for mobile applications published by zakarialabs on Google Play." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #fbf9f4;
+      --ink: #1c1917;
+      --ink-secondary: #4a453f;
+      --muted: #78716a;
+      --accent: #b84a27;
+      --accent-hover: #9a3b1d;
+      --border: #dfd8cc;
+      --pill-bg: #ebe5d9;
+      --knob: #fbf9f4;
+    }
+
+    html.dark {
+      --bg: #141210;
+      --surface: #1b1815;
+      --ink: #efeae0;
+      --ink-secondary: #bfb7aa;
+      --muted: #8a8277;
+      --accent: #d96b43;
+      --accent-hover: #e67f58;
+      --border: #2c2722;
+      --pill-bg: #2c2722;
+      --knob: #efeae0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+    }
+
+    /* Top utility bar matching zakarialabs.space */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .topbar a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .topbar a:hover {
+      color: var(--accent);
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 0;
+      padding: 4px 0;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: none;
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      color: var(--ink);
+    }
+
+    .switch-track {
+      position: relative;
+      display: inline-block;
+      width: 30px;
+      height: 16px;
+      border-radius: 999px;
+      background-color: var(--pill-bg);
+      border: 1px solid var(--border);
+      transition: background-color 0.2s ease;
+    }
+
+    .switch-knob {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--muted);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    html.dark .switch-knob {
+      transform: translateX(14px);
+      background-color: var(--accent);
+    }
+
+    /* Title Header */
+    .header {
+      padding: 44px 0 32px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-weight: 400;
+      font-size: clamp(2.1rem, 5vw, 2.85rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .lead {
+      margin: 20px 0 0;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    /* Hairline 3-column metadata strip */
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-top: 28px;
+    }
+
+    .meta-cell {
+      padding: 14px 16px 14px 0;
+    }
+
+    .meta-cell + .meta-cell {
+      padding-left: 16px;
+      border-left: 1px solid var(--border);
+    }
+
+    .meta-label {
+      display: block;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .meta-value a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .meta-value a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Sections */
+    main {
+      margin-top: 8px;
+    }
+
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-num {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-weight: 400;
+      font-size: 1.45rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 12px;
+      padding-left: 18px;
+      color: var(--ink-secondary);
+    }
+
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    a.inline-link {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    a.inline-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Contact row */
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fbf9f4;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 20px 18px 48px;
+      }
+
+      .header {
+        padding: 32px 0 24px;
+      }
+
+      .meta-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .meta-cell {
+        padding: 12px 0;
+      }
+
+      .meta-cell + .meta-cell {
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid var(--border);
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a href="https://www.zakarialabs.space/" target="_blank" rel="noopener noreferrer">zakarialabs &middot; legal</a>
+      <button id="themeToggle" class="theme-btn no-print" type="button" aria-label="Toggle night edition" aria-pressed="false">
+        <span>Night edition</span>
+        <span class="switch-track" aria-hidden="true">
+          <span class="switch-knob"></span>
+        </span>
+      </button>
+    </header>
+
+    <div class="header">
+      <p class="eyebrow">Google Play Store &middot; Developer Terms</p>
+      <h1>Terms of Use</h1>
+      <p class="subtitle">Mobile Applications by zakarialabs</p>
+      <p class="lead">
+        These Terms of Use govern your access to and use of all Android applications developed and published by <strong>zakarialabs</strong> on the Google Play Store.
+      </p>
+
+      <div class="meta-strip">
+        <div class="meta-cell">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">zakarialabs</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a></span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 5, 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section id="acceptance">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2>Acceptance of Terms</h2>
+        </div>
+        <p>
+          By downloading, installing, or using any application published by <strong>zakarialabs</strong> ("we," "our," or "us"), you agree to be bound by these Terms of Use and our Privacy Policy. If you do not agree, do not install or use our applications.
+        </p>
+      </section>
+
+      <section id="license">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2>License to Use</h2>
+        </div>
+        <p>
+          Subject to your compliance with these Terms, <strong>zakarialabs</strong> grants you a limited, non-exclusive, non-transferable, revocable license to download and use our applications on compatible Android devices for personal, non-commercial use in accordance with Google Play's Terms of Service.
+        </p>
+      </section>
+
+      <section id="acceptable-use">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2>Acceptable Use</h2>
+        </div>
+        <p>When using our applications, you agree not to:</p>
+        <ul>
+          <li>Copy, modify, reverse-engineer, decompile, or attempt to extract source code, except to the extent permitted by applicable law.</li>
+          <li>Disrupt, overload, or interfere with the security, integrity, or operation of any app or connected service.</li>
+          <li>Use the applications for any unlawful, fraudulent, or harmful purpose, or to infringe the rights of others.</li>
+          <li>Redistribute, resell, or commercially exploit our applications without prior written permission.</li>
+        </ul>
+      </section>
+
+      <section id="accounts-and-purchases">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2>Accounts, Purchases &amp; Subscriptions</h2>
+        </div>
+        <p>
+          If a specific application offers user accounts, you are responsible for maintaining the confidentiality of your credentials and for all activity under your account.
+        </p>
+        <p>
+          Any paid applications, in-app purchases, or subscriptions are billed and managed directly through Google Play and are subject to Google Play's payment, renewal, and refund policies.
+        </p>
+      </section>
+
+      <section id="intellectual-property">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2>Intellectual Property</h2>
+        </div>
+        <p>
+          All software, code, interfaces, graphics, trademarks, and original content included in our applications are owned by <strong>zakarialabs</strong> or its licensors and are protected by applicable intellectual property laws. Any content you create or store locally in an app remains yours.
+        </p>
+      </section>
+
+      <section id="third-party">
+        <div class="section-head">
+          <span class="section-num">06</span>
+          <h2>Third-Party Services</h2>
+        </div>
+        <p>
+          Our applications may integrate with or link to third-party services (such as Google Play Services or external websites). We do not control and are not responsible for the content, availability, or practices of third-party services, which are governed by their own terms and policies.
+        </p>
+      </section>
+
+      <section id="disclaimer">
+        <div class="section-head">
+          <span class="section-num">07</span>
+          <h2>Disclaimer of Warranties</h2>
+        </div>
+        <p>
+          To the fullest extent permitted by applicable law, our applications are provided <strong>"as is"</strong> and <strong>"as available"</strong> without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee that any app will be uninterrupted, error-free, or compatible with every device.
+        </p>
+      </section>
+
+      <section id="liability">
+        <div class="section-head">
+          <span class="section-num">08</span>
+          <h2>Limitation of Liability</h2>
+        </div>
+        <p>
+          To the fullest extent permitted by applicable law, <strong>zakarialabs</strong> will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, profits, or revenue arising from your use of or inability to use our applications.
+        </p>
+      </section>
+
+      <section id="termination-and-changes">
+        <div class="section-head">
+          <span class="section-num">09</span>
+          <h2>Termination &amp; Changes</h2>
+        </div>
+        <p>
+          We may update, modify, suspend, or discontinue any application or feature at any time, and we may suspend or terminate access if you violate these Terms. You may stop using an application and uninstall it at any time.
+        </p>
+        <p>
+          We may revise these Terms periodically by posting the updated version on this page with a new Effective Date. Continued use of our applications after changes take effect constitutes acceptance of the updated Terms.
+        </p>
+      </section>
+
+      <section id="contact">
+        <div class="section-head">
+          <span class="section-num">10</span>
+          <h2>Contact</h2>
+        </div>
+        <p>
+          Questions regarding these Terms of Use for <strong>zakarialabs</strong> can be sent directly to <a class="inline-link" href="mailto:code.ahmedzakaria@gmail.com">code.ahmedzakaria@gmail.com</a>.
+        </p>
+        <div class="contact-actions no-print">
+          <a class="btn btn-primary" href="mailto:code.ahmedzakaria@gmail.com?subject=Terms%20of%20Use%20Inquiry%20-%20zakarialabs">Email Developer &#8599;</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" type="button">Copy Email</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://www.zakarialabs.space/" target="_blank" rel="noopener noreferrer">&larr; Back to zakarialabs.space</a>
+      <span>&copy; 2026 zakarialabs</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const EMAIL = 'code.ahmedzakaria@gmail.com';
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+
+      function applyTheme(isDark) {
+        htmlEl.classList.toggle('dark', isDark);
+        if (themeToggle) {
+          themeToggle.setAttribute('aria-pressed', String(isDark));
+        }
+      }
+
+      let saved = null;
+      try {
+        saved = localStorage.getItem('zakarialabs_night');
+      } catch (e) {
+        saved = null;
+      }
+      applyTheme(saved === 'true');
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          const next = !htmlEl.classList.contains('dark');
+          applyTheme(next);
+          try {
+            localStorage.setItem('zakarialabs_night', String(next));
+          } catch (e) {}
+        });
+      }
+
+      if (copyEmailBtn) {
+        let resetTimer = null;
+        function setCopied() {
+          copyEmailBtn.textContent = 'Copied';
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            copyEmailBtn.textContent = 'Copy Email';
+          }, 2000);
+        }
+
+        copyEmailBtn.addEventListener('click', function () {
+          function fallback() {
+            const ta = document.createElement('textarea');
+            ta.value = EMAIL;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+              setCopied();
+            } catch (e) {}
+            document.body.removeChild(ta);
+          }
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(EMAIL).then(setCopied, fallback);
+          } else {
+            fallback();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
